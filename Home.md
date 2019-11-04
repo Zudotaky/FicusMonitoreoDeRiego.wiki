@@ -10,6 +10,8 @@ La idea surgió al ver que existían varios monitores de riego pagos pero no hab
 
 # Objetivo
 
+Su principal funcionalidad es poner en vista los estados de las plantas que monitorea en tiempo real de una forma sensilla de visualizar.
+
 # Metodologias de trabajo
 
 # Tecnología
