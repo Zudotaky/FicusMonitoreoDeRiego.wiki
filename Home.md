@@ -14,7 +14,13 @@ Su principal funcionalidad es poner en vista los estados de las plantas que moni
 
 # Metodologias de trabajo
 
-# Tecnología
+Para realizar el trabajo utilizamos un tablero de kanban y scrum.
+
+# Tecnologías
+
+* [Python](https://www.python.org/)
+* [ReactJS](https://reactjs.org/)
+* [Flask](https://palletsprojects.com/p/flask/)
 
 
 
