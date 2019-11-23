@@ -1,3 +1,5 @@
+![Ficus_caso_uso_Arduino](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoArduino.jpg)
+
 # Espacios y Plantas
 
 Se crearon dos representaciones del modelo, los Espacios que representan lugares tales como jardines, terrazas, parques, o cualquier otro donde pueda ponerse una planta y la Planta. Ambos dispones de información como su nombre, una breve descripción y una imagen representativa.
