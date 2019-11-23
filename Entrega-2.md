@@ -1,3 +1,7 @@
+![Ficus_caso_uso_Arduino](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoArduino.jpg)
+
+![Ficus_caso_uso_Arduino](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoEstadoPlanta.jpg)
+
 # Experiencia de usuario
 
 Se mejora la experiencia de usuario creando una lista de espacios horizontal. Además al seleccionar uno de estos espacios ahora se muestran la plantas que contiene.
