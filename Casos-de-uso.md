@@ -1,7 +1,8 @@
 # Diagrama de casos de uso
 
-![Ficus_caso_uso_Registro](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoRegistro.jpg)
 ![Ficus_caso_uso_Arduino](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoArduino.jpg)
+
+![Ficus_caso_uso_Registro](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoRegistro.jpg)
 
 # Visualizar estado actual y registro histórico
 
