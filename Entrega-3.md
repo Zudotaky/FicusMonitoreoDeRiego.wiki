@@ -1,3 +1,7 @@
+![Ficus_caso_uso_Arduino](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoArduino.jpg)
+
+![Ficus_caso_uso_Arduino](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/casoUsoRegistro.jpg)
+
 # Mejoras de la interfaz
 
 * Se agrega el logo de la aplicación al Header y se crea un Footer con una referencia a la wiki del proyecto.
