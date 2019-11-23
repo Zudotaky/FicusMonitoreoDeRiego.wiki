@@ -1,0 +1,1 @@
+![Modelo de entidad relación](https://github.com/Zudotaky/FicusMonitoreoDeRiego/blob/master/modelo.jpg)
